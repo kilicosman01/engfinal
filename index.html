@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>İngilizce Final Hazırlık</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <div class="app-container">
+        <aside class="sidebar" id="sidebar">
+            <div class="logo-area">
+                <div class="logo-icon">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                </div>
+                <div class="logo-text">
+                    <h1>ENG<span class="highlight">101</span></h1>
+                    <p>Final Master</p>
+                </div>
+            </div>
+
+            <div class="nav-container">
+                <p class="nav-label">HAFTALAR</p>
+                <nav class="week-nav" id="weekNav">
+                    <!-- Week buttons will be injected here via JS -->
+                </nav>
+            </div>
+
+            <div class="sidebar-footer">
+                <p>Başarılar Dileriz!</p>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header class="top-header">
+                <button class="menu-toggle" id="menuToggle">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+                <div class="header-title">
+                    <h2 id="currentWeekTitle">Başlamak için hafta seçin</h2>
+                    <span class="badge" id="questionCountBadge" style="display: none;">0 Soru</span>
+                </div>
+                <!-- <div class="header-actions">
+                    <button class="theme-toggle"><i class="fa-solid fa-moon"></i></button>
+                </div> -->
+            </header>
+
+            <div class="content-wrapper" id="contentWrapper" style="display: none;">
+                <div class="tabs">
+                    <button class="tab-item active" data-tab="notes">
+                        <i class="fa-solid fa-book-open"></i> Ders Notları
+                    </button>
+                    <button class="tab-item" data-tab="quiz">
+                        <i class="fa-solid fa-brain"></i> Alıştırma Testi
+                    </button>
+                </div>
+
+                <div class="tab-content" id="tabContent">
+                    <!-- Content injected here -->
+                </div>
+            </div>
+
+            <div class="empty-state" id="emptyState">
+                <div class="empty-icon">
+                    <i class="fa-solid fa-layer-group"></i>
+                </div>
+                <h3>Ders Seçimi Yapılmadı</h3>
+                <p>Sol menüden çalışmak istediğiniz haftayı seçerek notlara ulaşabilir ve test çözebilirsiniz.</p>
+            </div>
+        </main>
+    </div>
+
+    <!-- Overlay for mobile sidebar -->
+    <div class="overlay" id="overlay"></div>
+
+    <script src="weeks_data_part1.js"></script>
+    <script src="weeks_data_part2.js"></script>
+    <script src="weeks_data.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
